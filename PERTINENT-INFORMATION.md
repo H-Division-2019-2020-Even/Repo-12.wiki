@@ -13,9 +13,7 @@
  ## [Image 3](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwj51tnU2JfnAhUxyDgGHbFGBS8QjRx6BAgBEAQ&url=http%3A%2F%2Frrcateringchennai.com%2F&psig=AOvVaw3EF68HR04OTTeKsgd3uQ20&ust=1579799126387544)
 ***
 
-
-
- #**Existing Solutions:**
+#**Existing Solutions**
 
  ![Image 2.1](https://image.made-in-china.com/2f0j00GdHtjySFCQrR/Csjbot-Amy-Robot-Waiter-Humanoid-for-Catering-Delivery.jpg)   
  ## [Image 4](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwjHz9m815fnAhXtyzgGHXM8AYEQjRx6BAgBEAQ&url=https%3A%2F%2Fcsjbot.en.made-in-china.com%2Fproduct%2FKSHxBXvzfiph%2FChina-Csjbot-Amy-Robot-Waiter-Humanoid-for-Catering-Delivery.html&psig=AOvVaw1s4EgBkAwghyMMxU3pinws&ust=1579798843706321)
