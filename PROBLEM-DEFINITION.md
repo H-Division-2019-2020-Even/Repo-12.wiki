@@ -32,4 +32,32 @@
 |5.Materials to be used|Material used for the machine should be hygienic.|
 
 ## 1.3 Identifying Client's Objectives:
-|01||
+|**Sl.No**|**Objectives**|
+|---------|-----------------------|
+|01|Machine should be semi-automatic.|
+|02|Machine should be table mounted.|
+|03|Machine should have storage space.
+|04|Machine should serve Girmit.|
+|05|Machine should work on battery.|
+|06|Machine should be hygienic.|
+## 1.4 Identify Constraints:
+|**Sl.No**|**Constraints**|
+|---------|----------------|
+|01|Machine should weight less than 4 kgs.|
+|02|Machine should serve atleast 1 plate per minute.|
+|03|Machine should work for 3 hours continuously.|
+|04|Cost of the machine should be within Rs.4000.|
+|05|Machine should be durable.|
+## 1.5 Establish Functions:
+|**Sl.No**|**Functions**|
+|----------|----------------------|
+|01|Indicate the battery life.|
+|02|Sense the plate.|
+|03|Handling the spoon.|
+|04|Serve the Girmit.|
+|05|Plating the Girmit.|
+|06|Moving the plates.|
+
+
+
+
