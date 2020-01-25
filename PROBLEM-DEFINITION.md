@@ -6,11 +6,11 @@
 
 |**Questions**|**Answer**|**Objective/Function/Constraint**|
 |---------------------|------------------------------|---------------------------------------------------|
-|1.Are you expecting it to be fully automatic or semi-automatic?|||
-|2.The device should be table mounted or portable?||
-|3.How should it be operated?|||
-|4.Should the device be interactive?|||
-|5.Which kind of food items the machine should serve? |||
+|1.Are you expecting it to be fully automatic or semi-automatic?|The machine can be semi automatic.|Objective|
+|2.The device should be table mounted or portable?|We are thinking to place it on serving table.|Objective|
+|3.How should it be operated?|Battery will be more convenient one.|Objective|
+|4.Should the device be interactive?|Not necessary.|Function|
+|5.Which kind of food items the machine should serve? |We want to serve Girmit.|Objective|
 |6.Should it serve according to individual interest?|||
 |7.What should be the size of the machine?|||
 |8.What maximum weight are you expecting the device to be?|||
