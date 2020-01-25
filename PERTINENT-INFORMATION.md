@@ -7,6 +7,7 @@
 
  
  
+_Due to labours high demand, shortage of labours is faced._
 ![Image 1.2](https://www.broadwayatthebeach.com/img/blog/Servers.jpg?h=800)
  ## [Image 2](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwi86oHX2ZfnAhVywjgGHWBUBW0QjRx6BAgBEAQ&url=https%3A%2F%2Fwww.broadwayatthebeach.com%2Fblog%2F168&psig=AOvVaw17BVZGSXVaJoyfrjAaMFfM&ust=1579799441843864)
 
