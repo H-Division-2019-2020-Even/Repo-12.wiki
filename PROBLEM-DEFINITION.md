@@ -17,8 +17,7 @@
 |9.Do you want any storage space in machine?|Yes,we need storage to store the food.|Objective|
 |10.How many plates should it serve per minute?|1 plate per minute is OK.|Constraint|
 |11.For what duration are you expecting the machine work in a day?|It should serve for 3 hours a day.|Constraint|
-|12.What other features are you expecting in the device? |*It should sense the availability of food.
-*It should indicate battery life.|Function|
+|12.What other features are you expecting in the device? |*It should sense the availability of food.*It should indicate battery life.|Function|
 |13.Do you have any preference regarding the material to be used? |Any material which is hygienic to store food.|Objective|
 |14.Within what budget are you expecting the product?|Less than Rs.4000.|Constraint|
 |15.How many such machines do you need?|For now we require 1 such machine.|Constraint|
@@ -26,11 +25,11 @@
 ## 1.2 Basic Survey and requirements:
 |**Observation from Surveys**|**Requirements**|
 |-----------------------------|----------------|
-|1.Weight of Machine||
-|2.Working duration||
-|3.Cost||
-|4.Rate with which machine should work||
-|5.Materials to be used||
+|1.Weight of Machine|It should be Less than 4 kgs.|
+|2.Working duration|It should work for 3 hours a day.|
+|3.Cost|Machine should be built within Rs.4000 budget.|
+|4.Rate with which machine should work|Machine should serve 1 plate per minute.|
+|5.Materials to be used|Material used for the machine should be hygienic.|
 
 ## 1.3 Identifying Client's Objectives:
 |01||
