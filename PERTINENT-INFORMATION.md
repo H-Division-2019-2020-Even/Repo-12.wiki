@@ -25,6 +25,7 @@ _Due to labours high demand, shortage of labours is faced._
 
 
  
+_Mio robots are portable and are user friendly._
 ![Image 1.3](http://miokiosk.com/wp-content/uploads/2016/08/about_picture-min.png)
  ## [Image 5](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj44rCW2ZfnAhVIxzgGHcw3CYsQjRx6BAgBEAQ&url=http%3A%2F%2Fmiokiosk.com%2F&psig=AOvVaw1M9NQelXJOBgNdDRgjzNXQ&ust=1579799306616602)
 
