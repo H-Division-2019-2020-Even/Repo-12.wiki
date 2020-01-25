@@ -11,16 +11,17 @@
 |3.How should it be operated?|Battery will be more convenient one.|Objective|
 |4.Should the device be interactive?|Not necessary.|Function|
 |5.Which kind of food items the machine should serve? |We want to serve Girmit.|Objective|
-|6.Should it serve according to individual interest?|||
-|7.What should be the size of the machine?|||
-|8.What maximum weight are you expecting the device to be?|||
-|9.Do you want any storage space in machine?|||
-|10.How many plates should it serve per minute?|||
-|11.For what duration are you expecting the machine work in a day?|||
-|12.What other features are you expecting in the device? |||
-|13.Do you have any preference regarding the material to be used? |||
-|14.Within what budget are you expecting the product?|||
-|15.How many such machines do you need?|||
+|6.Should it serve according to individual interest?|No, it should serve 1 boul for everyone.|Constraint|
+|7.What should be the size of the machine?|16 inches to 21 inches will be suitable.|Constraint|
+|8.What maximum weight are you expecting the device to be?|Less than 4kgs.|Constraint|
+|9.Do you want any storage space in machine?|Yes,we need storage to store the food.|Objective|
+|10.How many plates should it serve per minute?|1 plate per minute is OK.|Constraint|
+|11.For what duration are you expecting the machine work in a day?|It should serve for 3 hours a day.|Constraint|
+|12.What other features are you expecting in the device? |*It should sense the availability of food.
+*It should indicate battery life.|Function|
+|13.Do you have any preference regarding the material to be used? |Any material which is hygienic to store food.|Objective|
+|14.Within what budget are you expecting the product?|Less than Rs.4000.|Constraint|
+|15.How many such machines do you need?|For now we require 1 such machine.|Constraint|
 
 ## 1.2 Basic Survey and requirements:
 |**Observation from Surveys**|**Requirements**|
