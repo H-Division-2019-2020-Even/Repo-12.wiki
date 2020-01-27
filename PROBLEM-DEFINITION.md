@@ -50,11 +50,11 @@
 ## 1.5 Establish Functions:
 |**Sl.No**|**Functions**|
 |----------|----------------------|
-|02|Sense the plate.|
-|03|Handling the spoon.|
-|04|Serve the Girmit.|
-|05| the Girmit.|
-|06|Moving the plates.|
+|01|Sense the plate.|
+|02|Handling the spoon.|
+|03|Serve the Girmit.|
+|04|Garnishing the Girmit.|
+|05|Moving the plates.|
 
 
 
